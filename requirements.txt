@@ -1,0 +1,20 @@
+# The study notebook (edtrust.py). The run used torch 2.11.0 (CUDA 13.0) and transformers 5.27.1.
+marimo
+torch
+transformers>=5.27
+accelerate
+bitsandbytes
+datasets
+huggingface_hub
+sentencepiece
+protobuf
+tiktoken
+scikit-learn
+numpy
+pandas
+matplotlib
+pyyaml
+requests
+# analysis/ only needs numpy, scikit-learn, matplotlib, safetensors and huggingface_hub
+safetensors
+pillow
